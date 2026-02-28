@@ -1,0 +1,1 @@
+{"version":3,"file":"content.js","mappings":";;;;;AAAA;AACA","sources":["webpack://chess-coach-extension/./src/content.ts"],"sourcesContent":["\"use strict\";\nconsole.log('Chess Coach: Content script loaded');\n"],"names":[],"sourceRoot":""}

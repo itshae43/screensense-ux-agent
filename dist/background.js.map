@@ -1,0 +1,1 @@
+{"version":3,"file":"background.js","mappings":";;;;;AAAA;AACA","sources":["webpack://chess-coach-extension/./src/background.ts"],"sourcesContent":["\"use strict\";\nconsole.log('Chess Coach: Background worker started');\n"],"names":[],"sourceRoot":""}
